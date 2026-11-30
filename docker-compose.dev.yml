@@ -64,7 +64,7 @@ services:
 
   postgres:
     # Volume is the 18+ parent dir. PGDATA is versioned. A 17 .../data volume will not start; reset or dump/restore.
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     profiles: ["nestjs", "auth", "web", "all"]
     networks:
       - dev-network
